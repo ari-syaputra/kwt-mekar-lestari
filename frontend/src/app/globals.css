@@ -301,6 +301,13 @@ button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible
   .ecosystem-card { min-height: 155px; }
 }
 
+@media (max-width: 340px) {
+  .topbar-inner { grid-template-columns: minmax(0, 1fr) auto; gap: 4px; }
+  .brand { min-width: 0; gap: 7px; }
+  .header-login { display: none; }
+  .stats-grid { grid-template-columns: 1fr; }
+}
+
 .prediction-result-panel { min-height: 0; }
 .prediction-result-panel .result-empty { min-height: 315px; padding: 22px; }
 .prediction-result-panel .result-empty strong { font-size: 15px; }
